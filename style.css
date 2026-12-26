@@ -94,11 +94,11 @@ img { display: block; max-width: 100%; }
 .hero-proof { display: flex; align-items: center; gap: 12px; margin-top: 53px; color: #858da7; font-size: 9px; }
 .hero-proof b { color: var(--accent); }
 .proof-line { width: 34px; height: 1px; background: var(--accent); }
-.hero-visual { min-height: 410px; position: relative; padding: 20px; border: 1px solid rgba(154,160,210,.22); border-radius: 19px; background: linear-gradient(145deg,rgba(25,31,55,.94),rgba(13,17,31,.88)); box-shadow: 0 30px 100px rgba(0,0,0,.35), inset 0 1px rgba(255,255,255,.05); }
-.visual-top { display: flex; justify-content: space-between; color: #858da8; font-size: 8px; }
+.hero-visual { min-height: 410px; position: relative; padding: 20px 20px 70px; border: 1px solid rgba(154,160,210,.22); border-radius: 19px; background: linear-gradient(145deg,rgba(25,31,55,.94),rgba(13,17,31,.88)); box-shadow: 0 30px 100px rgba(0,0,0,.35), inset 0 1px rgba(255,255,255,.05); }
+.visual-top { display: flex; justify-content: space-between; gap: 12px; padding-left: 150px; color: #858da8; font-size: 8px; }
 .visual-top i { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); margin-right: 7px; }
 .visual-live { color: var(--mint); font-size: 8px; }
-.visual-main { position: relative; margin-top: 35px; padding: 20px 20px 15px; border: 1px solid rgba(255,255,255,.07); border-radius: 12px; background: rgba(5,8,18,.42); }
+.visual-main { position: relative; margin-top: 55px; padding: 20px 20px 15px; border: 1px solid rgba(255,255,255,.07); border-radius: 12px; background: rgba(5,8,18,.42); }
 .visual-label { color: #aab1c8; font-size: 9px; }
 .visual-chart { height: 180px; display: flex; gap: 14px; margin-top: 22px; }
 .chart-y { display: flex; flex-direction: column; justify-content: space-between; color: #68728e; font: 8px var(--mono); padding-bottom: 2px; }
@@ -106,15 +106,15 @@ img { display: block; max-width: 100%; }
 .chart-bars i { width: 7%; height: var(--h); border-radius: 5px 5px 0 0; background: linear-gradient(180deg,#b9e4ff,rgba(91,170,224,.25)); box-shadow: 0 0 18px rgba(105,191,255,.18); animation: growBar 1s both; transform-origin: bottom; }
 .chart-bars i:nth-child(2n) { background: linear-gradient(180deg,#71b6ff,rgba(91,127,224,.2)); }
 .chart-months { display: flex; justify-content: space-around; padding-left: 30px; margin-top: 10px; color: #68728e; font-size: 7px; }
-.visual-bottom { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid rgba(255,255,255,.08); margin-top: 24px; padding-top: 15px; }
+.visual-bottom { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid rgba(255,255,255,.08); margin-top: 24px; padding-top: 15px; padding-right: 140px; }
 .visual-bottom div { display: grid; gap: 4px; }
 .visual-bottom small, .floating-chip small { color: #707b98; font-size: 7px; }
 .visual-bottom strong { color: #dfe3f4; font-size: 10px; }
-.floating-chip { position: absolute; display: flex; align-items: center; gap: 10px; padding: 11px 14px; border: 1px solid rgba(172,218,255,.22); border-radius: 10px; background: rgba(20,25,45,.94); box-shadow: 0 12px 35px rgba(0,0,0,.3); }
+.floating-chip { position: absolute; z-index: 5; display: flex; align-items: center; gap: 10px; padding: 11px 14px; border: 1px solid rgba(172,218,255,.22); border-radius: 10px; background: rgba(20,25,45,.94); box-shadow: 0 12px 35px rgba(0,0,0,.3); }
 .floating-chip span:last-child { display: grid; gap: 2px; }
 .floating-chip b { font-size: 10px; }
-.chip-one { top: 92px; left: -36px; }
-.chip-two { bottom: 34px; right: -30px; }
+.chip-one { top: -18px; left: -18px; }
+.chip-two { bottom: -18px; right: -18px; }
 .chip-icon { width: 27px; height: 27px; display: grid; place-items: center; border-radius: 7px; background: rgba(115,224,192,.12); color: var(--mint); font-weight: 800; }
 .chip-python { background: rgba(105,167,255,.14); color: var(--blue); font-size: 10px; }
 .visual-orbit { position: absolute; border: 1px solid rgba(151,205,255,.15); border-radius: 50%; pointer-events: none; }
@@ -282,11 +282,13 @@ img { display: block; max-width: 100%; }
   .hero-inner { padding: 75px 0 100px; gap: 60px; }
   .hero h1 { font-size: clamp(42px,11vw,60px); }
   .hero-lede { font-size: 15px; }
-  .hero-visual { min-height: 350px; padding: 15px; }
-  .visual-main { margin-top: 26px; padding: 16px 13px 13px; }
+  .hero-visual { min-height: 350px; padding: 15px 15px 55px; }
+  .visual-top { padding-left: 115px; }
+  .visual-main { margin-top: 45px; padding: 16px 13px 13px; }
   .visual-chart { height: 145px; }
-  .chip-one { left: -12px; top: 76px; }
-  .chip-two { right: -12px; bottom: 20px; }
+  .visual-bottom { padding-right: 105px; gap: 10px; }
+  .chip-one { left: -8px; top: -10px; }
+  .chip-two { right: -8px; bottom: -10px; }
   .floating-chip { padding: 8px 10px; }
   .floating-chip b { font-size: 8px; }
   .floating-chip small { font-size: 6px; }
